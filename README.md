@@ -1,8 +1,8 @@
 # Ledgr
 
-[![CI](https://github.com/manthu01/Geld-Flow/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/manthu01/Geld-Flow/actions/workflows/ci.yml)
+[![CI](https://github.com/manthu01/ledgr/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/manthu01/ledgr/actions/workflows/ci.yml)
 
-**Live: [geld-flow-web.vercel.app](https://geld-flow-web.vercel.app/)**
+**Live: [get-ledgr.vercel.app](https://get-ledgr.vercel.app/)**
 
 An expense-splitting platform for groups and pairs — IOU ledger, live activity feed, debt simplification, a Telegram bot, a positive-only reputation system, and pixel-art badges.
 
