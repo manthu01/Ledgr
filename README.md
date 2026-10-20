@@ -6,7 +6,7 @@
 
 An expense-splitting platform for groups and pairs — IOU ledger, live activity feed, debt simplification, a Telegram bot, a positive-only reputation system, and pixel-art badges.
 
-<!-- TODO: add screenshot — ![Ledgr dashboard](docs/screenshot.png) -->
+![Ledgr landing page](docs/screenshot.png)
 
 ## Notable engineering
 
