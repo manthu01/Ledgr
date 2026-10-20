@@ -1,6 +1,20 @@
 # Ledgr
 
+[![CI](https://github.com/manthu01/Geld-Flow/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/manthu01/Geld-Flow/actions/workflows/ci.yml)
+
+**Live: [geld-flow-web.vercel.app](https://geld-flow-web.vercel.app/)**
+
 An expense-splitting platform for groups and pairs — IOU ledger, live activity feed, debt simplification, a Telegram bot, a positive-only reputation system, and pixel-art badges.
+
+<!-- TODO: add screenshot — ![Ledgr dashboard](docs/screenshot.png) -->
+
+## Notable engineering
+
+**Sessions silently dying on reload in production.** Every hard reload or direct URL visit logged users out — but only in prod, never locally. The web app (`vercel.app`) and API (`onrender.com`) are different *sites*, so the `SameSite=Lax` refresh cookie was never attached to the cross-origin `/auth/refresh` fetch. The fix was `SameSite=None; Secure` in production, keeping `Lax` locally where both apps share `localhost` and there's no HTTPS.
+
+**An N+1 from 1+2N requests down to 3.** The analysis page fetched the ledger list, then fired an activity request and an expense-count request *per ledger* — someone in 5 ledgers made 11 round trips, in two sequential waves, before anything rendered. Found by watching real network traffic on the live site rather than guessing. A single server-side summary endpoint replaced the fan-out: one membership query, one cross-ledger activity query, one grouped count — 3 queries regardless of N. (The same "measure, don't assume" pass also caught three components each fetching `/ledgers` independently on every page; that fetch now happens once in the app shell and is shared via context.)
+
+**Atomic refresh-token rotation under concurrent refreshes.** Two refreshes racing with the same cookie (React Strict Mode double-firing a mount effect is enough) could both read the token as valid and each issue a new pair. Rotation now claims the token with a single guarded `UPDATE ... WHERE revoked_at IS NULL`; the database guarantees exactly one caller flips it, so one wins the rotation and the other gets a clean 401.
 
 ## Status
 
@@ -40,6 +54,8 @@ pnpm dev:web                  # http://localhost:3000
 Copy `apps/api/.env.example` to `apps/api/.env` before starting the API. Sign-in is email + password — no separate sign-up, an unrecognized email just creates the account on the spot.
 
 ### Running checks
+
+CI runs all four on every push and PR to `main` (see `.github/workflows/ci.yml`).
 
 ```bash
 pnpm lint          # all packages
