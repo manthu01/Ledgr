@@ -2,7 +2,7 @@
 #
 # Build from the repo root so the workspace packages (packages/db,
 # packages/shared) are in context:
-#   docker build -f apps/api/Dockerfile -t geld-flow-api .
+#   docker build -f apps/api/Dockerfile -t ledgr-api .
 
 FROM node:22-slim AS base
 RUN apt-get update && apt-get install -y --no-install-recommends openssl \
@@ -20,8 +20,8 @@ RUN pnpm install --frozen-lockfile
 
 FROM deps AS build
 COPY . .
-RUN pnpm --filter @geld-flow/db generate
-RUN pnpm --filter @geld-flow/api build
+RUN pnpm --filter @ledgr/db generate
+RUN pnpm --filter @ledgr/api build
 
 FROM base AS runner
 ENV NODE_ENV=production

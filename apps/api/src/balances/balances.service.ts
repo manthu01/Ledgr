@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { prisma } from '@geld-flow/db';
+import { prisma } from '@ledgr/db';
 import { LedgerAccessService } from '../common/ledger-access.service';
 
 export interface MemberBalance {

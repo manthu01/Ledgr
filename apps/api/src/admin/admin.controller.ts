@@ -10,7 +10,7 @@ import {
 import {
   adminSetPasswordSchema,
   type AdminSetPasswordInput,
-} from '@geld-flow/shared';
+} from '@ledgr/shared';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { ZodValidationPipe } from '../common/zod-validation.pipe';
 import { AdminGuard } from './admin.guard';

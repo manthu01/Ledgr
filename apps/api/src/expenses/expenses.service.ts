@@ -4,8 +4,8 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { prisma, Prisma, type Expense } from '@geld-flow/db';
-import type { CreateExpenseInput, EditExpenseInput } from '@geld-flow/shared';
+import { prisma, Prisma, type Expense } from '@ledgr/db';
+import type { CreateExpenseInput, EditExpenseInput } from '@ledgr/shared';
 import { LedgerAccessService } from '../common/ledger-access.service';
 import { BadgesService } from '../badges/badges.service';
 import { computeShares } from './split.util';

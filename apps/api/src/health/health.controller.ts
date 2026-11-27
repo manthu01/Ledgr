@@ -1,6 +1,6 @@
 import { Controller, Get, ServiceUnavailableException } from '@nestjs/common';
 import { SkipThrottle } from '@nestjs/throttler';
-import { prisma } from '@geld-flow/db';
+import { prisma } from '@ledgr/db';
 
 @Controller('health')
 @SkipThrottle()

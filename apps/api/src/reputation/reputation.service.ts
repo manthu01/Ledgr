@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { prisma, type Prisma, type UserScore } from '@geld-flow/db';
+import { prisma, type Prisma, type UserScore } from '@ledgr/db';
 import { computeRank } from './rank.util';
 
 export type ScoreView =

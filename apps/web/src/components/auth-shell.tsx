@@ -9,7 +9,7 @@ import { GlassCard } from "@/components/glass-card";
  * imported framer-motion directly the bundler hoists it into a chunk
  * shared across every route (confirmed by inspecting the production
  * build), shipping it to the authenticated app too. See
- * no-heavy-animation-in-geld-flow for why that's a hard no here.
+ * no-heavy-animation-in-ledgr for why that's a hard no here.
  */
 export function AuthShell({
   title,

@@ -45,8 +45,8 @@ Prerequisites: Node 20+, pnpm, Docker.
 ```bash
 pnpm install
 docker compose up -d          # Postgres + Redis
-pnpm --filter @geld-flow/db generate
-pnpm --filter @geld-flow/db migrate
+pnpm --filter @ledgr/db generate
+pnpm --filter @ledgr/db migrate
 pnpm dev:api                  # http://localhost:4000
 pnpm dev:web                  # http://localhost:3000
 ```

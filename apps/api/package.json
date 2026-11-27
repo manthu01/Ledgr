@@ -1,5 +1,5 @@
 {
-  "name": "@geld-flow/api",
+  "name": "@ledgr/api",
   "version": "0.0.1",
   "description": "",
   "author": "",
@@ -23,8 +23,8 @@
     "test:e2e": "jest --config ./test/jest-e2e.json"
   },
   "dependencies": {
-    "@geld-flow/db": "workspace:*",
-    "@geld-flow/shared": "workspace:*",
+    "@ledgr/db": "workspace:*",
+    "@ledgr/shared": "workspace:*",
     "@nestjs/common": "^11.0.1",
     "@nestjs/config": "^4.0.0",
     "@nestjs/core": "^11.0.1",

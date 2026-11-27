@@ -9,7 +9,7 @@ import {
   Query,
   UseGuards,
 } from '@nestjs/common';
-import type { User } from '@geld-flow/db';
+import type { User } from '@ledgr/db';
 import {
   createExpenseSchema,
   editExpenseSchema,
@@ -17,7 +17,7 @@ import {
   type CreateExpenseInput,
   type EditExpenseInput,
   type RespondToExpenseActionInput,
-} from '@geld-flow/shared';
+} from '@ledgr/shared';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { CurrentUser } from '../auth/decorators/current-user.decorator';
 import { ZodValidationPipe } from '../common/zod-validation.pipe';

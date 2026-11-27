@@ -1,9 +1,6 @@
 import { Body, Controller, Post, UseGuards } from '@nestjs/common';
-import type { User } from '@geld-flow/db';
-import {
-  createFeedbackSchema,
-  type CreateFeedbackInput,
-} from '@geld-flow/shared';
+import type { User } from '@ledgr/db';
+import { createFeedbackSchema, type CreateFeedbackInput } from '@ledgr/shared';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { CurrentUser } from '../auth/decorators/current-user.decorator';
 import { ZodValidationPipe } from '../common/zod-validation.pipe';

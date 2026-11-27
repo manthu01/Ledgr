@@ -8,8 +8,8 @@ import {
 import { ConfigService } from '@nestjs/config';
 import { JwtService } from '@nestjs/jwt';
 import * as bcrypt from 'bcryptjs';
-import { prisma, type User } from '@geld-flow/db';
-import type { UpdateProfileInput } from '@geld-flow/shared';
+import { prisma, type User } from '@ledgr/db';
+import type { UpdateProfileInput } from '@ledgr/shared';
 
 const BCRYPT_ROUNDS = 12;
 
@@ -380,7 +380,7 @@ export class AuthService {
         prisma.user.update({
           where: { id: userId },
           data: {
-            email: `deleted-${randomBytes(12).toString('hex')}@deleted.geldflow.internal`,
+            email: `deleted-${randomBytes(12).toString('hex')}@deleted.ledgr.internal`,
             username: await generateUniqueUsername(
               `deleted${randomBytes(4).toString('hex')}`,
             ),

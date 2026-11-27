@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { prisma } from '@geld-flow/db';
+import { prisma } from '@ledgr/db';
 
 function toNumber(value: unknown): number {
   return value === null || value === undefined ? 0 : Number(value);

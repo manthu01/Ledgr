@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { prisma } from '@geld-flow/db';
-import type { CreateFeedbackInput } from '@geld-flow/shared';
+import { prisma } from '@ledgr/db';
+import type { CreateFeedbackInput } from '@ledgr/shared';
 
 @Injectable()
 export class FeedbackService {

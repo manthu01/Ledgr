@@ -6,7 +6,7 @@ import {
   type OnModuleInit,
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { prisma } from '@geld-flow/db';
+import { prisma } from '@ledgr/db';
 import { ExpensesService } from '../expenses/expenses.service';
 import { matchMember, type MatchableMember } from './match-member.util';
 import { parseExpenseMessage } from './parse-expense-message.util';

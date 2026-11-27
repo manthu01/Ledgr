@@ -22,8 +22,8 @@ import {
   type CheckEmailInput,
   type LoginInput,
   type UpdateProfileInput,
-} from '@geld-flow/shared';
-import type { User } from '@geld-flow/db';
+} from '@ledgr/shared';
+import type { User } from '@ledgr/db';
 import type { CookieOptions, Request, Response } from 'express';
 import {
   AuthService,

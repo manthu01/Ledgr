@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 #
 # Build from the repo root so the workspace packages are in context:
-#   docker build -f apps/web/Dockerfile -t geld-flow-web .
+#   docker build -f apps/web/Dockerfile -t ledgr-web .
 
 FROM node:22-slim AS base
 RUN corepack enable
@@ -21,7 +21,7 @@ COPY . .
 # is actually reachable from users' browsers for this build.
 ARG NEXT_PUBLIC_API_URL=http://localhost:4000
 ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL
-RUN pnpm --filter @geld-flow/web build
+RUN pnpm --filter @ledgr/web build
 
 FROM base AS runner
 ENV NODE_ENV=production

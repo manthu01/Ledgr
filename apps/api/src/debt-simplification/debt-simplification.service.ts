@@ -3,7 +3,7 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { prisma } from '@geld-flow/db';
+import { prisma } from '@ledgr/db';
 import { LedgerAccessService } from '../common/ledger-access.service';
 import { BalancesService } from '../balances/balances.service';
 import { simplifyDebts, type SimplifiedTransfer } from './simplify-debts.util';

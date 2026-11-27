@@ -1,5 +1,5 @@
 {
-  "name": "geld-flow",
+  "name": "ledgr",
   "private": true,
   "version": "0.0.0",
   "engines": {
@@ -7,13 +7,13 @@
   },
   "packageManager": "pnpm@11.19.0+sha512.7881f3ed590d472c4a955e2b88b2121791116066dcc88cbca3849ec9b60f1bbaa6d2ccb221fa91da4e1c65bef2bcbe379365aea7ac539c7bf86dedc3a1b22dce",
   "scripts": {
-    "dev:web": "pnpm --filter @geld-flow/web dev",
-    "dev:api": "pnpm --filter @geld-flow/api dev",
+    "dev:web": "pnpm --filter @ledgr/web dev",
+    "dev:api": "pnpm --filter @ledgr/api dev",
     "build": "pnpm -r build",
     "lint": "pnpm -r lint",
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm -r test",
-    "db:generate": "pnpm --filter @geld-flow/db generate",
-    "db:migrate": "pnpm --filter @geld-flow/db migrate"
+    "db:generate": "pnpm --filter @ledgr/db generate",
+    "db:migrate": "pnpm --filter @ledgr/db migrate"
   }
 }

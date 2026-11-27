@@ -4,12 +4,12 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { prisma, type Ledger } from '@geld-flow/db';
+import { prisma, type Ledger } from '@ledgr/db';
 import type {
   CreateInviteInput,
   CreateLedgerInput,
   GetOrCreatePersonalLedgerInput,
-} from '@geld-flow/shared';
+} from '@ledgr/shared';
 import { LedgerAccessService } from '../common/ledger-access.service';
 import { BadgesService } from '../badges/badges.service';
 import { generateUniqueUsername } from '../auth/auth.service';
@@ -24,7 +24,7 @@ function hashToken(rawToken: string): string {
 // share, and settlement can reference it exactly like a real member.
 // The claim link lets that person later attach their own account — see
 // redeemClaim for how ownership of those rows transfers.
-const SHADOW_EMAIL_DOMAIN = 'members.geldflow.internal';
+const SHADOW_EMAIL_DOMAIN = 'members.ledgr.internal';
 const CLAIM_TOKEN_TTL_MS = 90 * 24 * 60 * 60 * 1000; // 90 days
 
 const MEMBER_SELECT = {

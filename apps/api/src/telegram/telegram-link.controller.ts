@@ -7,8 +7,8 @@ import {
   Post,
   UseGuards,
 } from '@nestjs/common';
-import { prisma } from '@geld-flow/db';
-import type { User } from '@geld-flow/db';
+import { prisma } from '@ledgr/db';
+import type { User } from '@ledgr/db';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { CurrentUser } from '../auth/decorators/current-user.decorator';
 import { LedgerAccessService } from '../common/ledger-access.service';

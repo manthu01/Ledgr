@@ -1,7 +1,7 @@
 import { Injectable, UnauthorizedException } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { PassportStrategy } from '@nestjs/passport';
-import { prisma } from '@geld-flow/db';
+import { prisma } from '@ledgr/db';
 import { ExtractJwt, Strategy } from 'passport-jwt';
 
 export interface AccessTokenPayload {

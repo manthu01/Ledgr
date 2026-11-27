@@ -1,4 +1,4 @@
-// Prisma schema for Geld Flow.
+// Prisma schema for Ledgr.
 // Mirrors §6 of the technical specification. Model fields are camelCase
 // (idiomatic for the generated client); @map keeps the actual Postgres
 // columns snake_case to match the documented schema.

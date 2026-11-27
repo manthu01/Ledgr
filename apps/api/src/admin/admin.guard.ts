@@ -6,7 +6,7 @@ import {
   ServiceUnavailableException,
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import type { User } from '@geld-flow/db';
+import type { User } from '@ledgr/db';
 
 /**
  * Runs after JwtAuthGuard, so req.user is already the authenticated

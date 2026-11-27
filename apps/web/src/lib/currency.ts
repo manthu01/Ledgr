@@ -1,4 +1,4 @@
-import { SUPPORTED_DISPLAY_CURRENCIES, type SupportedDisplayCurrency } from "@geld-flow/shared";
+import { SUPPORTED_DISPLAY_CURRENCIES, type SupportedDisplayCurrency } from "@ledgr/shared";
 
 export { SUPPORTED_DISPLAY_CURRENCIES };
 export type { SupportedDisplayCurrency };

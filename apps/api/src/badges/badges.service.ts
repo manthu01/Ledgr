@@ -1,5 +1,5 @@
 import { Injectable, type OnModuleInit } from '@nestjs/common';
-import { prisma, type Prisma } from '@geld-flow/db';
+import { prisma, type Prisma } from '@ledgr/db';
 import { BADGE_DEFINITIONS, type BadgeKey } from './badge-definitions';
 
 @Injectable()

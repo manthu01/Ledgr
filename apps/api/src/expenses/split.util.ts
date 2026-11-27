@@ -1,5 +1,5 @@
 import { BadRequestException } from '@nestjs/common';
-import type { CreateExpenseInput } from '@geld-flow/shared';
+import type { CreateExpenseInput } from '@ledgr/shared';
 
 export interface ComputedShare {
   userId: string;

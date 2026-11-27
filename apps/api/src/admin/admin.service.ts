@@ -4,7 +4,7 @@ import {
   NotFoundException,
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { prisma } from '@geld-flow/db';
+import { prisma } from '@ledgr/db';
 import { AuthService } from '../auth/auth.service';
 
 @Injectable()

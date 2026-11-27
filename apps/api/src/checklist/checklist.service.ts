@@ -3,11 +3,11 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { prisma } from '@geld-flow/db';
+import { prisma } from '@ledgr/db';
 import type {
   CreateChecklistItemInput,
   EditChecklistItemInput,
-} from '@geld-flow/shared';
+} from '@ledgr/shared';
 import { LedgerAccessService } from '../common/ledger-access.service';
 import { BadgesService } from '../badges/badges.service';
 

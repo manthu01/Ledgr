@@ -1,4 +1,4 @@
-import type { Rank } from '@geld-flow/db';
+import type { Rank } from '@ledgr/db';
 
 /**
  * Positive-only: rank is driven entirely by a monotonically increasing

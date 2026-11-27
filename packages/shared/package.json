@@ -1,5 +1,5 @@
 {
-  "name": "@geld-flow/shared",
+  "name": "@ledgr/shared",
   "version": "0.0.0",
   "private": true,
   "type": "module",

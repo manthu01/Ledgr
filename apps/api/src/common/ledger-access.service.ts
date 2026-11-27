@@ -1,5 +1,5 @@
 import { ForbiddenException, Injectable } from '@nestjs/common';
-import { prisma, type LedgerMember, type LedgerRole } from '@geld-flow/db';
+import { prisma, type LedgerMember, type LedgerRole } from '@ledgr/db';
 
 /**
  * Membership/role checks shared by every ledger-scoped feature (expenses,
