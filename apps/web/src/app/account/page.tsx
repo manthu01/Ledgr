@@ -333,11 +333,7 @@ export default function AccountPage() {
           <GlassCard className="space-y-2 p-5">
             <h2 className="font-display text-sm font-medium text-ink">Contact us</h2>
             <p className="text-sm text-ink-soft">
-              Questions, bug reports, or ideas — reach out any time at{" "}
-              <a href="mailto:hello@geldflow.app" className="text-accent-strong underline underline-offset-2">
-                hello@geldflow.app
-              </a>
-              .
+              Questions, bug reports, or ideas — send them any time with the form below.
             </p>
           </GlassCard>
         </Reveal>
